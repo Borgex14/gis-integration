@@ -1,0 +1,29 @@
+gis-mt:
+  api:
+    base-url: https://int.edo.crpt.tech
+  auth:
+    url: https://int.edo.crpt.tech/oauth/token
+    client-id: your-client-id
+    client-secret: your-client-secret
+
+gis:
+  mt:
+    base-url: ${gis-mt.api.base-url}
+
+crypto:
+  pro:
+    enabled: false
+  keystore:
+    path: classpath:/keystore.p12
+    password: change
+  key:
+    alias: my-key
+    password: password
+
+server:
+  port: 8080
+
+spring:
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+3

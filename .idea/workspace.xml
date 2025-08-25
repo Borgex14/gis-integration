@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b5d17e1d-2e25-4c2f-b922-f866cafd05b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HELP.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/GisIntegrationApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/DocumentsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/EDOLiteAPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/IdentifyToolsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/MarkedProductsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/MarkingOperationsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/OperationsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/api/ProductsApi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/auth/AuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/auth/TokenCache.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/config/RestTemplateConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/controller/DocumentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/controller/MarkingController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/controller/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/converter/DocumentConverter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/ApiErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/CryptoException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/DocumentExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/DocumentProcessingException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/DocumentValidationException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/GisMtApiException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/GisMtErrorHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/exception/GisMtExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/factory/DocumentFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/AggregationDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/AggregationUnit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Author.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Content.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ContractCommissioning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ContractProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Country.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/CrossBorder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/CrossBorderProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Currency.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/CustomsDeclaration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Description.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Detail.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/DisaggregationDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Document.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/DocumentRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/DocumentRequestImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/DocumentResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/GoodIdentificationNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/GoodsImport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/GovZak.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/GroundsDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ImportProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/IndividualCommissioning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/IndividualProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/IntroduceGoods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/MarkedProductChild.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/MarkedProductFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/MarkedProductInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/MarkedProductListResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/MoneyGrounds.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/OstDescriptionDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Participant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/PaymentDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ProductChild.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ProductDescription.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ProductFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ProductInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ProductListResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ReaggregationDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Region.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/RemainderProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/RemaindersMarking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/RemarkInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Revision.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Shipment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/ShipmentConfirmation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Signer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Unit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/model/Waybill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/service/CryptoProService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/service/document/DocumentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/service/mark/MarkingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/state/ProductStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/type/DocumentType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/util/DateUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/util/ValidationUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gis_integration/validator/DocumentValidator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/gis_integration/GisIntegrationApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/gis_integration/api/IdentifyToolsApiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/gis_integration/api/ProductsApiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/gis_integration/auth/AuthServiceTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/example/gis_integration/service/document/DocumentServiceTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Enum" />
+        <option value="Class" />
+        <option value="JUnit5 Test Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="31PahfMy7xipeT6zqhuGGhH80JH" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.GisIntegrationApplication.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AuthServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DocumentServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GisIntegrationApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.IdentifyToolsApiIntegrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.IdentifyToolsApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.IdentifyToolsApiTest.getProductInfoByCis_shouldReturnProductInfo.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProductsApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.gis-integration [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.gis-integration [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.gis-integration [install].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Ageu/IdeaProjects/gis-integration&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="com.example.gis_integration.auth" />
+      <recent name="com.example.gis_integration.service.document" />
+      <recent name="com.example.gis_integration.api" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn install" />
+      <command value="mvn compile" />
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.GisIntegrationApplicationTests">
+    <configuration name="AuthServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="gis-integration" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.gis_integration.auth.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.gis_integration.auth" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gis_integration.auth.AuthServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DocumentServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="gis-integration" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.gis_integration.service.document.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.gis_integration.service.document" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gis_integration.service.document.DocumentServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GisIntegrationApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="gis-integration" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.gis_integration.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.gis_integration" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gis_integration.GisIntegrationApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IdentifyToolsApiIntegrationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="gis-integration" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.gis_integration.api.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.gis_integration.api" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gis_integration.api.IdentifyToolsApiIntegrationTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductsApiTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="gis-integration" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.gis_integration.api.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.gis_integration.api" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gis_integration.api.ProductsApiTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.GisIntegrationApplicationTests" />
+        <item itemvalue="JUnit.DocumentServiceTest" />
+        <item itemvalue="JUnit.ProductsApiTest" />
+        <item itemvalue="JUnit.AuthServiceTest" />
+        <item itemvalue="JUnit.IdentifyToolsApiIntegrationTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b5d17e1d-2e25-4c2f-b922-f866cafd05b8" name="Changes" comment="" />
+      <created>1755428281135</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755428281135</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
